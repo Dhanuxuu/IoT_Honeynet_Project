@@ -1,0 +1,27 @@
+{
+  "source": "D:\\Primary\\university of sri jayawardenapura\\Computer Science\\Fourth Year\\FYP\\Data\\Data_main\\all_data.csv",
+  "sha256": "0110133a1b06a14b24227d92bfd4a15ca72472ceb93b3e3324b6e7e6772f68ee",
+  "rows": 42568,
+  "original_predictors": 39,
+  "class_count": 34,
+  "min_count_per_class": 1252,
+  "max_count_per_class": 1252,
+  "missing_values": 0,
+  "nonfinite_numeric_values": 0,
+  "exact_duplicate_rows": 0,
+  "constant_features": [],
+  "repeated_feature_vector_groups": 1,
+  "conflicting_label_feature_vector_groups": 1,
+  "protocol_type_observed_values": [
+    0.0,
+    1.0,
+    6.0,
+    17.0,
+    47.0
+  ],
+  "caveats": [
+    "Already-sampled CSV: cannot reconstruct unsampled source records or capture IDs.",
+    "Perfectly balanced sample is not representative of natural benign/attack prevalence.",
+    "Previously examined on this dataset: a new split is not an independent external test."
+  ]
+}

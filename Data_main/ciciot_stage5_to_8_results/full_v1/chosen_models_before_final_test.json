@@ -1,0 +1,20 @@
+{
+  "binary": {
+    "model": "Tuned_RandomForest",
+    "feature_set": "all",
+    "validation_macro_f1": 0.7415589658625589,
+    "validation_log_loss": 0.09080834926813246
+  },
+  "family": {
+    "model": "RandomForest__all",
+    "feature_set": "all",
+    "validation_macro_f1": 0.7301241591096238,
+    "validation_log_loss": 0.5162843996831483
+  },
+  "fine34": {
+    "model": "Hybrid_XGB_MLP",
+    "feature_set": "all",
+    "validation_macro_f1": 0.6429536266977887,
+    "validation_log_loss": 0.990129137260647
+  }
+}

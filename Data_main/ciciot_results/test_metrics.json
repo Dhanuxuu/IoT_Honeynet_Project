@@ -1,0 +1,22 @@
+{
+  "winner": "tuned_xgboost",
+  "metrics": {
+    "accuracy": 0.6426558095834638,
+    "precision_macro": 0.6580679324691183,
+    "recall_macro": 0.6425938506020226,
+    "f1_macro": 0.637821711538209,
+    "log_loss": 1.025199357538243,
+    "fit_seconds": null,
+    "predict_seconds": null
+  },
+  "winner_config": {
+    "kind": "tuned",
+    "model": "xgboost",
+    "params": {
+      "select__k": "all",
+      "classifier__n_estimators": 120,
+      "classifier__max_depth": 6,
+      "classifier__learning_rate": 0.04
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "sha256_source_before": "0110133a1b06a14b24227d92bfd4a15ca72472ceb93b3e3324b6e7e6772f68ee",
+  "sha256_source_after": "0110133a1b06a14b24227d92bfd4a15ca72472ceb93b3e3324b6e7e6772f68ee",
+  "source_unchanged": true,
+  "random_seed": 42,
+  "split_policy": "Repeated feature vectors entirely train; singleton records stratified 70/15/15",
+  "n_train": 29798,
+  "n_validation": 6385,
+  "n_test": 6385,
+  "original_predictors": 39,
+  "encoded_predictors": 43,
+  "training_only_feature_selection": true,
+  "rfe_enabled": false,
+  "test_metrics_not_calculated": true,
+  "research_limitations": [
+    "This CSV was already class-balanced before the split; balancing cannot be undone from the sample.",
+    "No capture or device IDs are available for group-by-session validation.",
+    "The same 42,568 records were inspected in an earlier notebook; this is not a fresh external test.",
+    "Attack-family mapping is a proposed mapping; verify against original dataset documentation.",
+    "Feature importance and KS distance describe association, not causal attack effects."
+  ]
+}

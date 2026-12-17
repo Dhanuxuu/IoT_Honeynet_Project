@@ -1,0 +1,10 @@
+{
+  "threshold": 0.95,
+  "proposed_removals_train_only": [
+    "IPv",
+    "LLC",
+    "Tot size",
+    "fin_count"
+  ],
+  "warning": "Pairwise correlation filtering is order-dependent; compare reduced versus full features on validation data."
+}
